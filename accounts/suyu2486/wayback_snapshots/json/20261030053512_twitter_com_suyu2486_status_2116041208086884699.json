@@ -1,0 +1,309 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1910715228523831296",
+    "conversation_id": "2115700385918918851",
+    "created_at": "2026-10-30T05:35:12.000Z",
+    "display_text_range": [
+      11,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T06:35:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116041208086884699"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1380127785000206341",
+          "start": 0,
+          "username": "btctianze"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116041208086884699",
+    "in_reply_to_user_id": "1380127785000206341",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115700385918918851",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@btctianze 我的妈呀大哥"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 34550,
+        "height": 1280,
+        "media_key": "13_2115700252405903360",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2115700252405903360/img/HpCf9-2SUULXHwNW.jpg",
+        "public_metrics": {
+          "view_count": 1433030
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115700252405903360/vid/avc1/320x568/zkd1zOz4fknp31bG.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115700252405903360/vid/avc1/480x852/dzZ6h8pcltDfdupi.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115700252405903360/vid/avc1/720x1280/WezDBqeLgJ6wBJHG.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2115700252405903360/pl/U5jiulCVUTs0F4HO.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1910715228523831296",
+        "conversation_id": "2115700385918918851",
+        "created_at": "2026-10-30T05:35:12.000Z",
+        "display_text_range": [
+          11,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T06:35:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116041208086884699"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1380127785000206341",
+              "start": 0,
+              "username": "btctianze"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116041208086884699",
+        "in_reply_to_user_id": "1380127785000206341",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115700385918918851",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@btctianze 我的妈呀大哥"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2115700252405903360"
+          ]
+        },
+        "author_id": "1380127785000206341",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "id": "1129067985451118593",
+              "name": "Physical Education"
+            }
+          }
+        ],
+        "conversation_id": "2115700385918918851",
+        "created_at": "2026-10-29T07:00:54.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T08:00:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115700385918918851"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/9oMKoN730z",
+              "end": 41,
+              "expanded_url": "https://x.com/btctianze/status/2115700385918918851/video/1",
+              "media_key": "13_2115700252405903360",
+              "start": 18,
+              "url": "https://t.co/9oMKoN730z"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115700385918918851",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2115700252405903360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 18780,
+          "impression_count": 2423316,
+          "like_count": 66322,
+          "quote_count": 341,
+          "reply_count": 867,
+          "retweet_count": 4954
+        },
+        "reply_settings": "everyone",
+        "text": "成都体育学院，学生混乱亲嘴和交换😶 https://t.co/9oMKoN730z"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-11T15:23:19.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "fnvpn1.net/#/register?cod…",
+                "end": 23,
+                "expanded_url": "https://www.fnvpn1.net/#/register?code=LTvljRT1",
+                "start": 0,
+                "url": "https://t.co/7QmOrkHoKY"
+              }
+            ]
+          }
+        },
+        "id": "1910715228523831296",
+        "is_identity_verified": false,
+        "location": "自用蜂鸟vpn",
+        "most_recent_tweet_id": "2116041208086884699",
+        "name": "小玉",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1910715228523831296/1766048126",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011441195206184960/1Y96PmUx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1986,
+          "following_count": 178,
+          "like_count": 21125,
+          "listed_count": 0,
+          "media_count": 29,
+          "tweet_count": 6733
+        },
+        "url": "https://t.co/7QmOrkHoKY",
+        "username": "suyu2486",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-04-08T11:58:31.000Z",
+        "description": "喜欢撸各种毛，一毛两毛不嫌少，水滴石穿，绳锯木断。\n数字货币交易平台首选币安https://t.co/os622cI21g",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "binance.com/join?ref=45352…",
+                "end": 61,
+                "expanded_url": "http://www.binance.com/join?ref=453526538",
+                "start": 38,
+                "url": "https://t.co/os622cI21g"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/btctianze",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/btctianze",
+                "start": 0,
+                "url": "https://t.co/aIlCmOI4M7"
+              }
+            ]
+          }
+        },
+        "id": "1380127785000206341",
+        "is_identity_verified": false,
+        "location": "与光同尘",
+        "most_recent_tweet_id": "2116005246040494449",
+        "name": "天泽👀",
+        "pinned_tweet_id": "2115622208265666600",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1380127785000206341/1789885072",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101556383598653440/8_r8jqKO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10682,
+          "following_count": 3368,
+          "like_count": 191,
+          "listed_count": 31,
+          "media_count": 1207,
+          "tweet_count": 3048
+        },
+        "url": "https://t.co/aIlCmOI4M7",
+        "username": "btctianze",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

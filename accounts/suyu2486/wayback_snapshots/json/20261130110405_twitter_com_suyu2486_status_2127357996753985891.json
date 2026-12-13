@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1910715228523831296",
+    "conversation_id": "2127356725246542322",
+    "created_at": "2026-11-30T11:04:05.000Z",
+    "display_text_range": [
+      9,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T12:04:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127357996753985891"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1564088613427712000",
+          "start": 0,
+          "username": "FicoKts"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127357996753985891",
+    "in_reply_to_user_id": "1564088613427712000",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127356725246542322",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@FicoKts 干得漂亮！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1910715228523831296",
+        "conversation_id": "2127356725246542322",
+        "created_at": "2026-11-30T11:04:05.000Z",
+        "display_text_range": [
+          9,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T12:04:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127357996753985891"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1564088613427712000",
+              "start": 0,
+              "username": "FicoKts"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127357996753985891",
+        "in_reply_to_user_id": "1564088613427712000",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127356725246542322",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@FicoKts 干得漂亮！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1564088613427712000",
+        "conversation_id": "2127356725246542322",
+        "created_at": "2026-11-30T10:59:02.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T11:59:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127356725246542322"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127356725246542322",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "上班第一天把经理的车撞了。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-11T15:23:19.000Z",
+        "description": "无病呻吟",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "work-fengniao.com",
+                "end": 23,
+                "expanded_url": "https://www.work-fengniao.com",
+                "start": 0,
+                "url": "https://t.co/s2dmJ9zgGa"
+              }
+            ]
+          }
+        },
+        "id": "1910715228523831296",
+        "is_identity_verified": false,
+        "location": "自用蜂鸟vpn",
+        "most_recent_tweet_id": "2127357996753985891",
+        "name": "小玉",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1910715228523831296/1795659914",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011441195206184960/1Y96PmUx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1970,
+          "following_count": 171,
+          "like_count": 21020,
+          "listed_count": 0,
+          "media_count": 32,
+          "tweet_count": 6805
+        },
+        "url": "https://t.co/s2dmJ9zgGa",
+        "username": "suyu2486",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-29T03:12:49.000Z",
+        "description": "@wcnm991314520\n@Locogiribor",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 0,
+                "username": "wcnm991314520"
+              },
+              {
+                "end": 27,
+                "start": 15,
+                "username": "Locogiribor"
+              }
+            ]
+          }
+        },
+        "id": "1564088613427712000",
+        "is_identity_verified": false,
+        "location": "恋爱中 不闲聊不过门",
+        "most_recent_tweet_id": "2127356725246542322",
+        "name": "Gemini",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1564088613427712000/1782414191",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116764265059389440/dYOqTmIz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1385,
+          "following_count": 115,
+          "like_count": 10792,
+          "listed_count": 1,
+          "media_count": 55,
+          "tweet_count": 1211
+        },
+        "url": "",
+        "username": "FicoKts",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

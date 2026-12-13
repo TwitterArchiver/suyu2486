@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1910715228523831296",
+    "conversation_id": "2115819337890070550",
+    "created_at": "2026-10-30T06:20:27.000Z",
+    "display_text_range": [
+      17,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T07:20:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116052596377231371"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "988485265902723074",
+          "start": 0,
+          "username": "gabriel_paivaLc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116052596377231371",
+    "in_reply_to_user_id": "988485265902723074",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115819337890070550",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@gabriel_paivaLc 恭喜"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1910715228523831296",
+        "conversation_id": "2115819337890070550",
+        "created_at": "2026-10-30T06:20:27.000Z",
+        "display_text_range": [
+          17,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T07:20:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116052596377231371"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "988485265902723074",
+              "start": 0,
+              "username": "gabriel_paivaLc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116052596377231371",
+        "in_reply_to_user_id": "988485265902723074",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115819337890070550",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gabriel_paivaLc 恭喜"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "988485265902723074",
+        "conversation_id": "2115819337890070550",
+        "created_at": "2026-10-29T14:53:34.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T15:53:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115819337890070550"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115819337890070550",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 95,
+          "impression_count": 375941,
+          "like_count": 29536,
+          "quote_count": 58,
+          "reply_count": 384,
+          "retweet_count": 690
+        },
+        "reply_settings": "everyone",
+        "text": "Oficialmente minha mãe venceu o câncer 😁"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-11T15:23:19.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "fnvpn1.net/#/register?cod…",
+                "end": 23,
+                "expanded_url": "https://www.fnvpn1.net/#/register?code=LTvljRT1",
+                "start": 0,
+                "url": "https://t.co/7QmOrkHoKY"
+              }
+            ]
+          }
+        },
+        "id": "1910715228523831296",
+        "is_identity_verified": false,
+        "location": "自用蜂鸟vpn",
+        "most_recent_tweet_id": "2116052596377231371",
+        "name": "小玉",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1910715228523831296/1766048126",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011441195206184960/1Y96PmUx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1986,
+          "following_count": 170,
+          "like_count": 21136,
+          "listed_count": 0,
+          "media_count": 29,
+          "tweet_count": 6740
+        },
+        "url": "https://t.co/7QmOrkHoKY",
+        "username": "suyu2486",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-04-23T18:30:27.000Z",
+        "description": "um grande fã de NBA/ Flamengo. #ThunderUp",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 41,
+                "start": 31,
+                "tag": "ThunderUp"
+              }
+            ]
+          }
+        },
+        "id": "988485265902723074",
+        "is_identity_verified": false,
+        "location": "Rio de Janeiro, Brasil",
+        "most_recent_tweet_id": "2115955341837910341",
+        "name": "paiva",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/988485265902723074/1719954858",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2016604165590360064/DApRGnuf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 226,
+          "following_count": 424,
+          "like_count": 105256,
+          "listed_count": 0,
+          "media_count": 35,
+          "tweet_count": 10759
+        },
+        "url": "",
+        "username": "gabriel_paivaLc",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

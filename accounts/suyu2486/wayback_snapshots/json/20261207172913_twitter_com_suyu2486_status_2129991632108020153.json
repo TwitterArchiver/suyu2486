@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1910715228523831296",
+    "conversation_id": "2129518306034164027",
+    "created_at": "2026-12-07T17:29:13.000Z",
+    "display_text_range": [
+      16,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T18:29:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129991632108020153"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1549598517680750592",
+          "start": 0,
+          "username": "thunder_c_torm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129991632108020153",
+    "in_reply_to_user_id": "1549598517680750592",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129518306034164027",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@thunder_c_torm 不一定…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1910715228523831296",
+        "conversation_id": "2129518306034164027",
+        "created_at": "2026-12-07T17:29:13.000Z",
+        "display_text_range": [
+          16,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T18:29:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129991632108020153"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1549598517680750592",
+              "start": 0,
+              "username": "thunder_c_torm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129991632108020153",
+        "in_reply_to_user_id": "1549598517680750592",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129518306034164027",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@thunder_c_torm 不一定…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1549598517680750592",
+        "conversation_id": "2129518306034164027",
+        "created_at": "2026-12-06T10:08:23.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T11:08:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129518306034164027"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129518306034164027",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 583,
+          "like_count": 13,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我这么温良的人这么说得出dirtytalk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-11T15:23:19.000Z",
+        "description": "无病呻吟",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "work-fengniao.com",
+                "end": 23,
+                "expanded_url": "https://www.work-fengniao.com",
+                "start": 0,
+                "url": "https://t.co/s2dmJ9zgGa"
+              }
+            ]
+          }
+        },
+        "id": "1910715228523831296",
+        "is_identity_verified": false,
+        "location": "自用蜂鸟vpn",
+        "most_recent_tweet_id": "2129991632108020153",
+        "name": "小玉",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1910715228523831296/1795659914",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011441195206184960/1Y96PmUx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1965,
+          "following_count": 171,
+          "like_count": 21111,
+          "listed_count": 0,
+          "media_count": 32,
+          "tweet_count": 6860
+        },
+        "url": "https://t.co/s2dmJ9zgGa",
+        "username": "suyu2486",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-20T03:34:18.000Z",
+        "description": "淡｜天选精神病｜恐惧型依恋｜没有回私信的义务",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/limn_es/bit",
+                "end": 23,
+                "expanded_url": "https://ngl.link/limn_es/bit",
+                "start": 0,
+                "url": "https://t.co/qjYMloiHGY"
+              }
+            ]
+          }
+        },
+        "id": "1549598517680750592",
+        "is_identity_verified": false,
+        "location": "🚪",
+        "most_recent_tweet_id": "2129941369292767287",
+        "name": "虺龛",
+        "pinned_tweet_id": "2044400161796104577",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1549598517680750592/1777653436",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2038467775128342528/bYTWKC1J_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 594,
+          "following_count": 195,
+          "like_count": 7770,
+          "listed_count": 1,
+          "media_count": 36,
+          "tweet_count": 389
+        },
+        "url": "https://t.co/qjYMloiHGY",
+        "username": "thunder_c_torm",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

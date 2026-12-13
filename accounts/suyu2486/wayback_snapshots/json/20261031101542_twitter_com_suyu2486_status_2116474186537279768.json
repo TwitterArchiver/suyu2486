@@ -1,0 +1,299 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1910715228523831296",
+    "conversation_id": "2116209131824812411",
+    "created_at": "2026-10-31T10:15:42.000Z",
+    "display_text_range": [
+      11,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T11:15:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116474186537279768"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1938108852752502784",
+          "start": 0,
+          "username": "520Seulgi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116474186537279768",
+    "in_reply_to_user_id": "1938108852752502784",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116209131824812411",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@520Seulgi 你到底在干什么？鸡腿！！！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2116209121565519872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV5I--FasAAdZq4.jpg",
+        "width": 3072
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2116209121578102787",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV5I--IasAMtVAy.jpg",
+        "width": 3072
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2116209121561313280",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV5I--EagAAezZ1.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1910715228523831296",
+        "conversation_id": "2116209131824812411",
+        "created_at": "2026-10-31T10:15:42.000Z",
+        "display_text_range": [
+          11,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T11:15:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116474186537279768"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1938108852752502784",
+              "start": 0,
+              "username": "520Seulgi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116474186537279768",
+        "in_reply_to_user_id": "1938108852752502784",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116209131824812411",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@520Seulgi 你到底在干什么？鸡腿！！！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116209121565519872",
+            "3_2116209121578102787",
+            "3_2116209121561313280"
+          ]
+        },
+        "author_id": "1938108852752502784",
+        "conversation_id": "2116209131824812411",
+        "created_at": "2026-10-30T16:42:28.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T17:42:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116209131824812411"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/AspmYBb4We",
+              "end": 37,
+              "expanded_url": "https://x.com/520Seulgi/status/2116209131824812411/photo/1",
+              "media_key": "3_2116209121565519872",
+              "start": 14,
+              "url": "https://t.co/AspmYBb4We"
+            },
+            {
+              "display_url": "pic.x.com/AspmYBb4We",
+              "end": 37,
+              "expanded_url": "https://x.com/520Seulgi/status/2116209131824812411/photo/1",
+              "media_key": "3_2116209121578102787",
+              "start": 14,
+              "url": "https://t.co/AspmYBb4We"
+            },
+            {
+              "display_url": "pic.x.com/AspmYBb4We",
+              "end": 37,
+              "expanded_url": "https://x.com/520Seulgi/status/2116209131824812411/photo/1",
+              "media_key": "3_2116209121561313280",
+              "start": 14,
+              "url": "https://t.co/AspmYBb4We"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116209131824812411",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2116209121565519872"
+          },
+          {
+            "media_key": "3_2116209121578102787"
+          },
+          {
+            "media_key": "3_2116209121561313280"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 8024,
+          "like_count": 64,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我今天到底口了多少人..？ https://t.co/AspmYBb4We"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-11T15:23:19.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "fnvpn1.net/#/register?cod…",
+                "end": 23,
+                "expanded_url": "https://www.fnvpn1.net/#/register?code=LTvljRT1",
+                "start": 0,
+                "url": "https://t.co/7QmOrkHoKY"
+              }
+            ]
+          }
+        },
+        "id": "1910715228523831296",
+        "is_identity_verified": false,
+        "location": "自用蜂鸟vpn",
+        "most_recent_tweet_id": "2116474186537279768",
+        "name": "小玉",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1910715228523831296/1766048126",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011441195206184960/1Y96PmUx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1987,
+          "following_count": 170,
+          "like_count": 21142,
+          "listed_count": 0,
+          "media_count": 29,
+          "tweet_count": 6744
+        },
+        "url": "https://t.co/7QmOrkHoKY",
+        "username": "suyu2486",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-26T05:35:41.000Z",
+        "description": "我在悉尼留学的生活需要 音乐 美食 和姜涩琪\n主人：@Moguchaozhurou\ndy🎵：520Seulgi",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 41,
+                "start": 26,
+                "username": "Moguchaozhurou"
+              }
+            ]
+          }
+        },
+        "id": "1938108852752502784",
+        "is_identity_verified": false,
+        "location": "≦10m",
+        "most_recent_tweet_id": "2116400497246806131",
+        "name": "鸡腿加点辣",
+        "pinned_tweet_id": "2029468162404868433",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1938108852752502784/1769652027",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2016692815770890240/wMgnuoLj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4959,
+          "following_count": 418,
+          "like_count": 14231,
+          "listed_count": 2,
+          "media_count": 2780,
+          "tweet_count": 9229
+        },
+        "url": "",
+        "username": "520Seulgi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

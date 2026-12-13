@@ -1,0 +1,272 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1910715228523831296",
+    "conversation_id": "2128904040713203930",
+    "created_at": "2026-12-05T03:58:18.000Z",
+    "display_text_range": [
+      10,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T04:58:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129062782285070375"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1646178074290176001",
+          "start": 0,
+          "username": "Ji_Kuaix"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129062782285070375",
+    "in_reply_to_user_id": "1646178074290176001",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128904040713203930",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Ji_Kuaix 月吗"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1679,
+        "media_key": "3_2128904026259660800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYti7rYbIAA7emG.jpg",
+        "width": 1214
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1910715228523831296",
+        "conversation_id": "2128904040713203930",
+        "created_at": "2026-12-05T03:58:18.000Z",
+        "display_text_range": [
+          10,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T04:58:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129062782285070375"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1646178074290176001",
+              "start": 0,
+              "username": "Ji_Kuaix"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129062782285070375",
+        "in_reply_to_user_id": "1646178074290176001",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128904040713203930",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ji_Kuaix 月吗"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128904026259660800"
+          ]
+        },
+        "author_id": "1646178074290176001",
+        "conversation_id": "2128904040713203930",
+        "created_at": "2026-12-04T17:27:31.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T18:27:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128904040713203930"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 17,
+              "start": 14,
+              "tag": "小狗"
+            },
+            {
+              "end": 21,
+              "start": 18,
+              "tag": "直男"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/R2OSE445NY",
+              "end": 45,
+              "expanded_url": "https://x.com/Ji_Kuaix/status/2128904040713203930/photo/1",
+              "media_key": "3_2128904026259660800",
+              "start": 22,
+              "url": "https://t.co/R2OSE445NY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128904040713203930",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128904026259660800"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 12,
+          "impression_count": 82645,
+          "like_count": 521,
+          "quote_count": 1,
+          "reply_count": 327,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "第一次爆照 好紧张啊... #小狗 #直男 https://t.co/R2OSE445NY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-11T15:23:19.000Z",
+        "description": "无病呻吟",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "work-fengniao.com",
+                "end": 23,
+                "expanded_url": "https://www.work-fengniao.com",
+                "start": 0,
+                "url": "https://t.co/s2dmJ9zgGa"
+              }
+            ]
+          }
+        },
+        "id": "1910715228523831296",
+        "is_identity_verified": false,
+        "location": "自用蜂鸟vpn",
+        "most_recent_tweet_id": "2129062782285070375",
+        "name": "小玉",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1910715228523831296/1795659914",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011441195206184960/1Y96PmUx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1966,
+          "following_count": 171,
+          "like_count": 21114,
+          "listed_count": 0,
+          "media_count": 32,
+          "tweet_count": 6853
+        },
+        "url": "https://t.co/s2dmJ9zgGa",
+        "username": "suyu2486",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-12T15:47:05.000Z",
+        "description": "服务器运维 AI技术 前后端开发 跨境电商\nOpenAI & C++忠实拥簇者\nAI艺术家 头像是自设oc\n核系艺术爱好者  ☛奶蛙核/NAIWACORE☚",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Ji_Kuaix",
+                "end": 23,
+                "expanded_url": "http://t.me/Ji_Kuaix",
+                "start": 0,
+                "url": "https://t.co/4IB85W52rV"
+              }
+            ]
+          }
+        },
+        "id": "1646178074290176001",
+        "is_identity_verified": true,
+        "location": "永恒の麦当劳",
+        "most_recent_tweet_id": "2129032387866865983",
+        "name": "鸡块",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1646178074290176001/1796297268",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128451129285787648/uzCuDZwW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1550,
+          "following_count": 1434,
+          "like_count": 8783,
+          "listed_count": 3,
+          "media_count": 1498,
+          "tweet_count": 6143
+        },
+        "url": "https://t.co/4IB85W52rV",
+        "username": "Ji_Kuaix",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

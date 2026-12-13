@@ -1,0 +1,295 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1910715228523831296",
+    "conversation_id": "2128124992244347105",
+    "created_at": "2026-12-03T00:43:42.000Z",
+    "display_text_range": [
+      28,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T01:43:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128289035663868348"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1553278286796451840",
+          "start": 0,
+          "username": "Dokiimelody"
+        },
+        {
+          "end": 27,
+          "id": "2027426463713206272",
+          "start": 13,
+          "username": "shimmyjimmy06"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128289035663868348",
+    "in_reply_to_user_id": "1553278286796451840",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128288025415455164",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Dokiimelody @shimmyjimmy06 nb"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1910715228523831296",
+        "conversation_id": "2128124992244347105",
+        "created_at": "2026-12-03T00:43:42.000Z",
+        "display_text_range": [
+          28,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T01:43:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128289035663868348"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1553278286796451840",
+              "start": 0,
+              "username": "Dokiimelody"
+            },
+            {
+              "end": 27,
+              "id": "2027426463713206272",
+              "start": 13,
+              "username": "shimmyjimmy06"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128289035663868348",
+        "in_reply_to_user_id": "1553278286796451840",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128288025415455164",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Dokiimelody @shimmyjimmy06 nb"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1553278286796451840",
+        "conversation_id": "2128124992244347105",
+        "created_at": "2026-12-03T00:39:41.000Z",
+        "display_text_range": [
+          15,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T01:39:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128288025415455164"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2027426463713206272",
+              "start": 0,
+              "username": "shimmyjimmy06"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128288025415455164",
+        "in_reply_to_user_id": "2027426463713206272",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128124992244347105",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@shimmyjimmy06 Eat."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-11T15:23:19.000Z",
+        "description": "无病呻吟",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "work-fengniao.com",
+                "end": 23,
+                "expanded_url": "https://www.work-fengniao.com",
+                "start": 0,
+                "url": "https://t.co/s2dmJ9zgGa"
+              }
+            ]
+          }
+        },
+        "id": "1910715228523831296",
+        "is_identity_verified": false,
+        "location": "自用蜂鸟vpn",
+        "most_recent_tweet_id": "2128289035663868348",
+        "name": "小玉",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1910715228523831296/1795659914",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011441195206184960/1Y96PmUx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1972,
+          "following_count": 170,
+          "like_count": 21042,
+          "listed_count": 0,
+          "media_count": 33,
+          "tweet_count": 6824
+        },
+        "url": "https://t.co/s2dmJ9zgGa",
+        "username": "suyu2486",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-30T07:16:29.000Z",
+        "description": "此账号皮下是一个有躯体化的活珠子\n\n接占卜烧香点蜡法事 塔罗师从龙女 家是出马的\n⬆️广告营业发在：@Dokiimelody_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 50,
+                "username": "Dokiimelody_"
+              }
+            ]
+          }
+        },
+        "id": "1553278286796451840",
+        "is_identity_verified": false,
+        "location": "0.01km",
+        "most_recent_tweet_id": "2128288564333232400",
+        "name": "十九岁帅到邻居想报警",
+        "pinned_tweet_id": "2039733988387139754",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1553278286796451840/1796138141",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127702141699792896/dHOc3EZg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1885,
+          "following_count": 71,
+          "like_count": 16529,
+          "listed_count": 6,
+          "media_count": 532,
+          "tweet_count": 6385
+        },
+        "url": "",
+        "username": "Dokiimelody",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-27T16:51:59.000Z",
+        "description": "高壮男only。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jimmychenzizzz…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jimmychenzizzzzz1",
+                "start": 0,
+                "url": "https://t.co/Pe26qbl113"
+              }
+            ]
+          }
+        },
+        "id": "2027426463713206272",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128125059575489005",
+        "name": "reallifeangel",
+        "pinned_tweet_id": "2081617032869785933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2027426463713206272/1782834216",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2048006848071233536/hdjUcc1J_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1558,
+          "following_count": 122,
+          "like_count": 1417,
+          "listed_count": 1,
+          "media_count": 95,
+          "tweet_count": 927
+        },
+        "url": "https://t.co/Pe26qbl113",
+        "username": "shimmyjimmy06",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

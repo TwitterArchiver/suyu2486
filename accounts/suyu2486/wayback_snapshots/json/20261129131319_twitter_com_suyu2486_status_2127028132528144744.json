@@ -1,0 +1,227 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1910715228523831296",
+    "conversation_id": "2126989174863716711",
+    "created_at": "2026-11-29T13:13:19.000Z",
+    "display_text_range": [
+      9,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T14:13:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127028132528144744"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1564088613427712000",
+          "start": 0,
+          "username": "FicoKts"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127028132528144744",
+    "in_reply_to_user_id": "1564088613427712000",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126989174863716711",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@FicoKts 求教程"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1910715228523831296",
+        "conversation_id": "2126989174863716711",
+        "created_at": "2026-11-29T13:13:19.000Z",
+        "display_text_range": [
+          9,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T14:13:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127028132528144744"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1564088613427712000",
+              "start": 0,
+              "username": "FicoKts"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127028132528144744",
+        "in_reply_to_user_id": "1564088613427712000",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126989174863716711",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@FicoKts 求教程"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1564088613427712000",
+        "conversation_id": "2126989174863716711",
+        "created_at": "2026-11-29T10:38:31.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T11:38:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126989174863716711"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126989174863716711",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1165,
+          "like_count": 13,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我被闹分手闹了一个礼拜瘦了六斤。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-11T15:23:19.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "work-fengniao.com",
+                "end": 23,
+                "expanded_url": "https://www.work-fengniao.com",
+                "start": 0,
+                "url": "https://t.co/s2dmJ9zgGa"
+              }
+            ]
+          }
+        },
+        "id": "1910715228523831296",
+        "is_identity_verified": false,
+        "location": "自用蜂鸟vpn",
+        "most_recent_tweet_id": "2127028132528144744",
+        "name": "小玉",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1910715228523831296/1795659914",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011441195206184960/1Y96PmUx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1969,
+          "following_count": 167,
+          "like_count": 20986,
+          "listed_count": 0,
+          "media_count": 32,
+          "tweet_count": 6784
+        },
+        "url": "https://t.co/s2dmJ9zgGa",
+        "username": "suyu2486",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-29T03:12:49.000Z",
+        "description": "@Locogiribor",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 0,
+                "username": "Locogiribor"
+              }
+            ]
+          }
+        },
+        "id": "1564088613427712000",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127015457345683576",
+        "name": "Gemini",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1564088613427712000/1782414191",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116764265059389440/dYOqTmIz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1336,
+          "following_count": 115,
+          "like_count": 10763,
+          "listed_count": 1,
+          "media_count": 55,
+          "tweet_count": 1200
+        },
+        "url": "",
+        "username": "FicoKts",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

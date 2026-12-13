@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1910715228523831296",
+    "conversation_id": "2126498513421029679",
+    "created_at": "2026-11-28T11:07:29.000Z",
+    "display_text_range": [
+      14,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T12:07:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126634074811027931"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1935291951894691840",
+          "start": 0,
+          "username": "edithjoe8511"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126634074811027931",
+    "in_reply_to_user_id": "1935291951894691840",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126498513421029679",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@edithjoe8511 不是我"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2126498513421029679].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2126498513421029679",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2126498513421029679"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1910715228523831296",
+        "conversation_id": "2126498513421029679",
+        "created_at": "2026-11-28T11:07:29.000Z",
+        "display_text_range": [
+          14,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T12:07:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126634074811027931"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1935291951894691840",
+              "start": 0,
+              "username": "edithjoe8511"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126634074811027931",
+        "in_reply_to_user_id": "1935291951894691840",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126498513421029679",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@edithjoe8511 不是我"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-11T15:23:19.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "fnvpn1.net/#/register?cod…",
+                "end": 23,
+                "expanded_url": "https://www.fnvpn1.net/#/register?code=LTvljRT1",
+                "start": 0,
+                "url": "https://t.co/7QmOrkHoKY"
+              }
+            ]
+          }
+        },
+        "id": "1910715228523831296",
+        "is_identity_verified": false,
+        "location": "自用蜂鸟vpn",
+        "most_recent_tweet_id": "2126634074811027931",
+        "name": "小玉",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1910715228523831296/1795659914",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011441195206184960/1Y96PmUx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1970,
+          "following_count": 166,
+          "like_count": 20981,
+          "listed_count": 0,
+          "media_count": 32,
+          "tweet_count": 6771
+        },
+        "url": "https://t.co/7QmOrkHoKY",
+        "username": "suyu2486",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-18T11:02:24.000Z",
+        "description": "原号龙眼山竹泡芙（@kawanarideonyou）之瑟瑟号+日常碎碎念mix 持续更新介意慎｜仅过曾经的互关+喜欢的推油｜我只想过一些简单难度的平静进阶生活｜Everything I have slips away far too easily, so I'll just let it be.",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 25,
+                "start": 9,
+                "username": "kawanarideonyou"
+              }
+            ]
+          }
+        },
+        "id": "1935291951894691840",
+        "is_identity_verified": false,
+        "location": "9452km",
+        "most_recent_tweet_id": "2103071129523163633",
+        "name": "空心泡芙",
+        "pinned_tweet_id": "2111278833978744844",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1935291951894691840/1774576196",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059990351432347648/nJo8k2Ps_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 133,
+          "following_count": 269,
+          "like_count": 11292,
+          "listed_count": 1,
+          "media_count": 196,
+          "tweet_count": 2553
+        },
+        "url": "",
+        "username": "edithjoe8511",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

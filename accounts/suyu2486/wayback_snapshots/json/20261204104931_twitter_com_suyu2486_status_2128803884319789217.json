@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1910715228523831296",
+    "conversation_id": "2128797649474367896",
+    "created_at": "2026-12-04T10:49:31.000Z",
+    "display_text_range": [
+      9,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T11:49:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128803884319789217"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1840457463348506624",
+          "start": 0,
+          "username": "CaTvTui"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128803884319789217",
+    "in_reply_to_user_id": "1840457463348506624",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128797649474367896",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@CaTvTui 哦"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1910715228523831296",
+        "conversation_id": "2128797649474367896",
+        "created_at": "2026-12-04T10:49:31.000Z",
+        "display_text_range": [
+          9,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T11:49:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128803884319789217"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1840457463348506624",
+              "start": 0,
+              "username": "CaTvTui"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128803884319789217",
+        "in_reply_to_user_id": "1840457463348506624",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128797649474367896",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CaTvTui 哦"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1840457463348506624",
+        "conversation_id": "2128797649474367896",
+        "created_at": "2026-12-04T10:24:45.000Z",
+        "display_text_range": [
+          0,
+          122
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T11:24:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128797649474367896"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128797649474367896",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 59,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "这个号卖掉啦，这个推我先退了。对不起宝们，这个推已经没办法给我带来快乐了，感觉是一种负担，也没有那么多精力和时间去写这个啦，虽然很舍不得，但天下没有不散的宴席，我也应该和你们说再见了，谢谢你们的陪伴，有缘再见啦。新号主你们也认识，是原号主本人。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-11T15:23:19.000Z",
+        "description": "无病呻吟",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "work-fengniao.com",
+                "end": 23,
+                "expanded_url": "https://www.work-fengniao.com",
+                "start": 0,
+                "url": "https://t.co/s2dmJ9zgGa"
+              }
+            ]
+          }
+        },
+        "id": "1910715228523831296",
+        "is_identity_verified": false,
+        "location": "自用蜂鸟vpn",
+        "most_recent_tweet_id": "2128803884319789217",
+        "name": "小玉",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1910715228523831296/1795659914",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011441195206184960/1Y96PmUx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1969,
+          "following_count": 170,
+          "like_count": 21055,
+          "listed_count": 0,
+          "media_count": 32,
+          "tweet_count": 6832
+        },
+        "url": "https://t.co/s2dmJ9zgGa",
+        "username": "suyu2486",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-29T18:23:58.000Z",
+        "description": "",
+        "id": "1840457463348506624",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128802025869816209",
+        "name": "5u",
+        "pinned_tweet_id": "2117619210373468618",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1840457463348506624/1791912013",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110057307807920128/SsIja7Nb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 882,
+          "following_count": 50,
+          "like_count": 475,
+          "listed_count": 1,
+          "media_count": 140,
+          "tweet_count": 1443
+        },
+        "url": "",
+        "username": "CaTvTui",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

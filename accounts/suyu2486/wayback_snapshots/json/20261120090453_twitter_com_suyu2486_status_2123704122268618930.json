@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1910715228523831296",
+    "conversation_id": "2123574096789471540",
+    "created_at": "2026-11-20T09:04:53.000Z",
+    "display_text_range": [
+      14,
+      55
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T10:04:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123704122268618930"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1573169818345172992",
+          "start": 0,
+          "username": "gaga20220923"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123704122268618930",
+    "in_reply_to_user_id": "1573169818345172992",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123574096789471540",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@gaga20220923 看见这行文字的时候，我缓慢的闭上了眼睛，因为我知道刚刚那一瞬间是我此生仅存的光明了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1910715228523831296",
+        "conversation_id": "2123574096789471540",
+        "created_at": "2026-11-20T09:04:53.000Z",
+        "display_text_range": [
+          14,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T10:04:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123704122268618930"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1573169818345172992",
+              "start": 0,
+              "username": "gaga20220923"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123704122268618930",
+        "in_reply_to_user_id": "1573169818345172992",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123574096789471540",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gaga20220923 看见这行文字的时候，我缓慢的闭上了眼睛，因为我知道刚刚那一瞬间是我此生仅存的光明了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1573169818345172992",
+        "conversation_id": "2123574096789471540",
+        "created_at": "2026-11-20T00:28:13.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T01:28:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123574096789471540"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2123574096789471540",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 15227,
+          "like_count": 240,
+          "quote_count": 7,
+          "reply_count": 80,
+          "retweet_count": 26
+        },
+        "reply_settings": "everyone",
+        "text": "春梦里，驴在操马，猫在操狗，公鸡操母鸭，黄牛操水牛，我在操猴，此可谓和谐自然，天下大同，呜呼乐哉。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-11T15:23:19.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "fnvpn1.net/#/register?cod…",
+                "end": 23,
+                "expanded_url": "https://www.fnvpn1.net/#/register?code=LTvljRT1",
+                "start": 0,
+                "url": "https://t.co/7QmOrkHoKY"
+              }
+            ]
+          }
+        },
+        "id": "1910715228523831296",
+        "is_identity_verified": false,
+        "location": "自用蜂鸟vpn",
+        "most_recent_tweet_id": "2123704122268618930",
+        "name": "小玉",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1910715228523831296/1766048126",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011441195206184960/1Y96PmUx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1980,
+          "following_count": 168,
+          "like_count": 21021,
+          "listed_count": 0,
+          "media_count": 32,
+          "tweet_count": 6764
+        },
+        "url": "https://t.co/7QmOrkHoKY",
+        "username": "suyu2486",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-23T04:38:15.000Z",
+        "description": "侠影佐助买你命😂😂踏焰追云纵😡炎凰燎原破😡燎原十八拍😡惊蛰破阵曲😡疾电穿云刺😡飞鸟折白梅😡雷麟碎空闪😡劫火烙八荒😡天守御劫😡踏日裁岳😡双剑齐鸣😡炎煌云追剑😡铁马残红😡胜你无需第二剑😏😏😏。",
+        "id": "1573169818345172992",
+        "is_identity_verified": false,
+        "location": "厕所",
+        "most_recent_tweet_id": "2123699794627707004",
+        "name": "牛逼的人名字都要取13个字（无敌火影大王）",
+        "pinned_tweet_id": "2123574096789471540",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1573169818345172992/1791319139",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107571340664594432/IZXDDnbx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2402,
+          "following_count": 535,
+          "like_count": 113957,
+          "listed_count": 9,
+          "media_count": 283,
+          "tweet_count": 11535
+        },
+        "url": "",
+        "username": "gaga20220923",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

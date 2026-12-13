@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1910715228523831296",
+    "conversation_id": "2126881509491793947",
+    "created_at": "2026-11-29T15:29:40.000Z",
+    "display_text_range": [
+      9,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T16:29:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127062443356803243"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1944944996106571776",
+          "start": 0,
+          "username": "Yuuwo4e"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127062443356803243",
+    "in_reply_to_user_id": "1944944996106571776",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126881509491793947",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yuuwo4e 准备研究后续呢，你看你这不是胡闹吗…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 837,
+        "media_key": "3_2126881502411837440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYQzdS6bUAA2oxi.jpg",
+        "width": 600
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1910715228523831296",
+        "conversation_id": "2126881509491793947",
+        "created_at": "2026-11-29T15:29:40.000Z",
+        "display_text_range": [
+          9,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T16:29:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127062443356803243"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1944944996106571776",
+              "start": 0,
+              "username": "Yuuwo4e"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127062443356803243",
+        "in_reply_to_user_id": "1944944996106571776",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126881509491793947",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yuuwo4e 准备研究后续呢，你看你这不是胡闹吗…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126881502411837440"
+          ]
+        },
+        "author_id": "1944944996106571776",
+        "conversation_id": "2126881509491793947",
+        "created_at": "2026-11-29T03:30:42.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T04:30:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126881509491793947"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/xH0f2a4Ahy",
+              "end": 46,
+              "expanded_url": "https://x.com/Yuuwo4e/status/2126881509491793947/photo/1",
+              "media_key": "3_2126881502411837440",
+              "start": 23,
+              "url": "https://t.co/xH0f2a4Ahy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126881509491793947",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126881502411837440"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1249,
+          "like_count": 22,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "刚睡醒觉得一切又充满希望 不想自杀 想自慰了 https://t.co/xH0f2a4Ahy"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-11T15:23:19.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "work-fengniao.com",
+                "end": 23,
+                "expanded_url": "https://www.work-fengniao.com",
+                "start": 0,
+                "url": "https://t.co/s2dmJ9zgGa"
+              }
+            ]
+          }
+        },
+        "id": "1910715228523831296",
+        "is_identity_verified": false,
+        "location": "自用蜂鸟vpn",
+        "most_recent_tweet_id": "2127062443356803243",
+        "name": "小玉",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1910715228523831296/1795659914",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011441195206184960/1Y96PmUx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1970,
+          "following_count": 170,
+          "like_count": 21010,
+          "listed_count": 0,
+          "media_count": 32,
+          "tweet_count": 6799
+        },
+        "url": "https://t.co/s2dmJ9zgGa",
+        "username": "suyu2486",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-15T02:20:06.000Z",
+        "description": "树洞 勿扰",
+        "id": "1944944996106571776",
+        "is_identity_verified": false,
+        "location": "杭州",
+        "most_recent_tweet_id": "2126881509491793947",
+        "name": "Yuu",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1944944996106571776/1765672788",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2000002570694361088/hnXKnYHx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3929,
+          "following_count": 14,
+          "like_count": 647,
+          "listed_count": 7,
+          "media_count": 8,
+          "tweet_count": 189
+        },
+        "url": "",
+        "username": "Yuuwo4e",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,299 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1910715228523831296",
+    "conversation_id": "2115414401637560621",
+    "created_at": "2026-10-29T06:29:49.000Z",
+    "display_text_range": [
+      15,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T07:29:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115692561834909728"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1759598042704207872",
+          "start": 0,
+          "username": "Oyama_Tsuimei"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115692561834909728",
+    "in_reply_to_user_id": "1759598042704207872",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115414401637560621",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Oyama_Tsuimei 开局不放激光笔的来"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 173103,
+        "height": 1080,
+        "media_key": "13_2115411778335363072",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2115411778335363072/img/IF2la_LuOVRnjLs-.jpg",
+        "public_metrics": {
+          "view_count": 12970
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115411778335363072/vid/avc1/480x360/7cojFFLnk6BifJ5m.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2115411778335363072/pl/cymM8KDGRrAL4oiD.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115411778335363072/vid/avc1/360x270/lJfW_9Ud0hp2H-jx.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115411778335363072/vid/avc1/960x720/Jx0lGMAt4_20EkP5.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115411778335363072/vid/avc1/1440x1080/I7veFIs6yow532ee.mp4"
+          }
+        ],
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1910715228523831296",
+        "conversation_id": "2115414401637560621",
+        "created_at": "2026-10-29T06:29:49.000Z",
+        "display_text_range": [
+          15,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T07:29:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115692561834909728"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1759598042704207872",
+              "start": 0,
+              "username": "Oyama_Tsuimei"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115692561834909728",
+        "in_reply_to_user_id": "1759598042704207872",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115414401637560621",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Oyama_Tsuimei 开局不放激光笔的来"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2115411778335363072"
+          ]
+        },
+        "author_id": "1759598042704207872",
+        "conversation_id": "2115414401637560621",
+        "created_at": "2026-10-28T12:04:30.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T13:04:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115414401637560621"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/mNxm1zykvu",
+              "end": 48,
+              "expanded_url": "https://x.com/Oyama_Tsuimei/status/2115414401637560621/video/1",
+              "media_key": "13_2115411778335363072",
+              "start": 25,
+              "url": "https://t.co/mNxm1zykvu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115414401637560621",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2115411778335363072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 22318,
+          "like_count": 81,
+          "quote_count": 0,
+          "reply_count": 65,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "别搁那看片见证骂土耳其人了\n来看我这波侠佐穿三😋 https://t.co/mNxm1zykvu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-11T15:23:19.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "fnvpn1.net/#/register?cod…",
+                "end": 23,
+                "expanded_url": "https://www.fnvpn1.net/#/register?code=LTvljRT1",
+                "start": 0,
+                "url": "https://t.co/7QmOrkHoKY"
+              }
+            ]
+          }
+        },
+        "id": "1910715228523831296",
+        "is_identity_verified": false,
+        "location": "自用蜂鸟vpn",
+        "most_recent_tweet_id": "2115692561834909728",
+        "name": "小玉",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1910715228523831296/1766048126",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011441195206184960/1Y96PmUx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1989,
+          "following_count": 178,
+          "like_count": 21117,
+          "listed_count": 0,
+          "media_count": 29,
+          "tweet_count": 6723
+        },
+        "url": "https://t.co/7QmOrkHoKY",
+        "username": "suyu2486",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-19T15:17:38.000Z",
+        "description": "我是坠明｜挚友：@ceptyphe｜初生的恰到好处，闪烁着人性的光辉的疯狂的后现代网络巨魔｜成分复杂，交友回关看成分，欢迎私信互动",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 8,
+                "username": "ceptyphe"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tsu1me1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tsu1me1",
+                "start": 0,
+                "url": "https://t.co/AghfCSrRUi"
+              }
+            ]
+          }
+        },
+        "id": "1759598042704207872",
+        "is_identity_verified": false,
+        "location": "距你头顶514米的热熔跳帮舱中",
+        "most_recent_tweet_id": "2115687033461190661",
+        "name": "Tsu1me1,the Leviathan",
+        "pinned_tweet_id": "2037089987309818231",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1759598042704207872/1782399268",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096159110349873152/AMK7Tfxz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1486,
+          "following_count": 1068,
+          "like_count": 1527,
+          "listed_count": 4,
+          "media_count": 528,
+          "tweet_count": 5612
+        },
+        "url": "https://t.co/AghfCSrRUi",
+        "username": "Oyama_Tsuimei",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,293 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1910715228523831296",
+    "conversation_id": "2129481696081051762",
+    "created_at": "2026-12-07T10:10:41.000Z",
+    "display_text_range": [
+      8,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T11:10:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129881274596851746"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "825183199198212096",
+          "start": 0,
+          "username": "Bitwux"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129881274596851746",
+    "in_reply_to_user_id": "825183199198212096",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129481696081051762",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Bitwux 哈哈哈哈哈"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1668,
+        "media_key": "3_2129481689999319041",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY1wUIgboAE5He_.jpg",
+        "width": 943
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1910715228523831296",
+        "conversation_id": "2129481696081051762",
+        "created_at": "2026-12-07T10:10:41.000Z",
+        "display_text_range": [
+          8,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T11:10:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129881274596851746"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "825183199198212096",
+              "start": 0,
+              "username": "Bitwux"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129881274596851746",
+        "in_reply_to_user_id": "825183199198212096",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129481696081051762",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Bitwux 哈哈哈哈哈"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129481689999319041"
+          ]
+        },
+        "author_id": "825183199198212096",
+        "conversation_id": "2129481696081051762",
+        "created_at": "2026-12-06T07:42:54.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T08:42:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129481696081051762"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/zHDb30HMcq",
+              "end": 32,
+              "expanded_url": "https://x.com/Bitwux/status/2129481696081051762/photo/1",
+              "media_key": "3_2129481689999319041",
+              "start": 9,
+              "url": "https://t.co/zHDb30HMcq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129481696081051762",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129481689999319041"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 113,
+          "impression_count": 188747,
+          "like_count": 2204,
+          "quote_count": 13,
+          "reply_count": 96,
+          "retweet_count": 68
+        },
+        "reply_settings": "everyone",
+        "text": "哈哈，这就是我。 https://t.co/zHDb30HMcq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-11T15:23:19.000Z",
+        "description": "无病呻吟",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "work-fengniao.com",
+                "end": 23,
+                "expanded_url": "https://www.work-fengniao.com",
+                "start": 0,
+                "url": "https://t.co/s2dmJ9zgGa"
+              }
+            ]
+          }
+        },
+        "id": "1910715228523831296",
+        "is_identity_verified": false,
+        "location": "自用蜂鸟vpn",
+        "most_recent_tweet_id": "2129881274596851746",
+        "name": "小玉",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1910715228523831296/1795659914",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011441195206184960/1Y96PmUx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1965,
+          "following_count": 171,
+          "like_count": 21105,
+          "listed_count": 0,
+          "media_count": 32,
+          "tweet_count": 6857
+        },
+        "url": "https://t.co/s2dmJ9zgGa",
+        "username": "suyu2486",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-01-28T03:26:20.000Z",
+        "description": "Investor & Researcher｜投资｜研究｜市场｜AI｜Crypto｜https://t.co/5pqnsZftci ｜ https://t.co/5SEXYaTHzf｜https://t.co/R49fVhFDyx｜https://t.co/z4L7oE7Z5n\n\n和同频的人产生深度连接。",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/bitewu",
+                "end": 64,
+                "expanded_url": "http://t.me/bitewu",
+                "start": 41,
+                "url": "https://t.co/5pqnsZftci"
+              },
+              {
+                "display_url": "binance.com",
+                "end": 90,
+                "expanded_url": "http://binance.com",
+                "start": 67,
+                "url": "https://t.co/5SEXYaTHzf"
+              },
+              {
+                "display_url": "okx.com",
+                "end": 114,
+                "expanded_url": "http://okx.com",
+                "start": 91,
+                "url": "https://t.co/R49fVhFDyx"
+              },
+              {
+                "display_url": "Gate.com",
+                "end": 138,
+                "expanded_url": "http://Gate.com",
+                "start": 115,
+                "url": "https://t.co/z4L7oE7Z5n"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "mirror.xyz/bitwu.eth",
+                "end": 23,
+                "expanded_url": "http://mirror.xyz/bitwu.eth",
+                "start": 0,
+                "url": "https://t.co/ogjpTXU6k0"
+              }
+            ]
+          }
+        },
+        "id": "825183199198212096",
+        "is_identity_verified": true,
+        "location": "Los Angeles, CA",
+        "most_recent_tweet_id": "2129878982069977538",
+        "name": "BITWU.ETH 🔆",
+        "pinned_tweet_id": "1537614958930055168",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/825183199198212096/1747640548",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011998329123770368/u69zr9Dx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 391762,
+          "following_count": 2437,
+          "like_count": 11949,
+          "listed_count": 3572,
+          "media_count": 13176,
+          "tweet_count": 38818
+        },
+        "url": "https://t.co/ogjpTXU6k0",
+        "username": "Bitwux",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

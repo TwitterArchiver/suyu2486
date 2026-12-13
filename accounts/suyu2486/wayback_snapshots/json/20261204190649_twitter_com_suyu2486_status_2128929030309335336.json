@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1910715228523831296",
+    "conversation_id": "2128928757700592014",
+    "created_at": "2026-12-04T19:06:49.000Z",
+    "display_text_range": [
+      16,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T20:06:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128929030309335336"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1818201663548817408",
+          "start": 0,
+          "username": "wetogether0923"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128929030309335336",
+    "in_reply_to_user_id": "1818201663548817408",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128928757700592014",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wetogether0923 唉"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1201,
+        "media_key": "3_2128928749420969984",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYt5awVagAAwDgn.jpg",
+        "width": 842
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1910715228523831296",
+        "conversation_id": "2128928757700592014",
+        "created_at": "2026-12-04T19:06:49.000Z",
+        "display_text_range": [
+          16,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T20:06:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128929030309335336"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1818201663548817408",
+              "start": 0,
+              "username": "wetogether0923"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128929030309335336",
+        "in_reply_to_user_id": "1818201663548817408",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128928757700592014",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wetogether0923 唉"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128928749420969984"
+          ]
+        },
+        "author_id": "1818201663548817408",
+        "conversation_id": "2128928757700592014",
+        "created_at": "2026-12-04T19:05:44.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T20:05:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128928757700592014"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/FLMU3HvwGT",
+              "end": 62,
+              "expanded_url": "https://x.com/wetogether0923/status/2128928757700592014/photo/1",
+              "media_key": "3_2128928749420969984",
+              "start": 39,
+              "url": "https://t.co/FLMU3HvwGT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128928757700592014",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128928749420969984"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "唉 行行好 别吊着我了呗 好不容易让自己放下了 你一给我发消息 我又原谅你了 https://t.co/FLMU3HvwGT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-11T15:23:19.000Z",
+        "description": "无病呻吟",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "work-fengniao.com",
+                "end": 23,
+                "expanded_url": "https://www.work-fengniao.com",
+                "start": 0,
+                "url": "https://t.co/s2dmJ9zgGa"
+              }
+            ]
+          }
+        },
+        "id": "1910715228523831296",
+        "is_identity_verified": false,
+        "location": "自用蜂鸟vpn",
+        "most_recent_tweet_id": "2128929030309335336",
+        "name": "小玉",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1910715228523831296/1795659914",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011441195206184960/1Y96PmUx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1966,
+          "following_count": 171,
+          "like_count": 21128,
+          "listed_count": 0,
+          "media_count": 32,
+          "tweet_count": 6848
+        },
+        "url": "https://t.co/s2dmJ9zgGa",
+        "username": "suyu2486",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-30T08:27:23.000Z",
+        "description": "ALL TOO WELL",
+        "id": "1818201663548817408",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128928757700592014",
+        "name": "🥕",
+        "pinned_tweet_id": "1824438567676047373",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1818201663548817408/1750678628",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1818348908894208004/Yk540jkz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 56,
+          "following_count": 143,
+          "like_count": 8116,
+          "listed_count": 0,
+          "media_count": 195,
+          "tweet_count": 1401
+        },
+        "url": "",
+        "username": "wetogether0923",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

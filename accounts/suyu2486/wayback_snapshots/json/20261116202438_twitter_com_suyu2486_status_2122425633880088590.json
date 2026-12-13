@@ -1,0 +1,272 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1910715228523831296",
+    "conversation_id": "2121788847956832619",
+    "created_at": "2026-11-16T20:24:38.000Z",
+    "display_text_range": [
+      10,
+      85
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T21:24:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122425633880088590"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1432261151371395073",
+          "start": 0,
+          "username": "0xcg2100"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122425633880088590",
+    "in_reply_to_user_id": "1432261151371395073",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121788847956832619",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@0xcg2100 玩你妈了个逼的合约😭😭😭我操你麻辣隔壁的😡😡😡天天你马勒戈壁插针插针😫😫😫老子操你马勒戈壁的🤬🤬🤬天天你马勒戈壁玩玩玩✋🏻🤚🏻玩你妈了个臭b合约😔😔😔"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 30021,
+        "height": 812,
+        "media_key": "13_2121788800582180864",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121788800582180864/img/IDflhnPtt4KKfg9g.jpg",
+        "public_metrics": {
+          "view_count": 332301
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121788800582180864/vid/avc1/320x480/Xr5unCMiaEft_WhI.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121788800582180864/vid/avc1/480x720/SRQJy7TRcOI2_QZQ.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121788800582180864/vid/avc1/540x812/ENaVz6ose-ROQQeL.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121788800582180864/pl/fHoRpVKHbWXe3pTR.m3u8?v=76c"
+          }
+        ],
+        "width": 540
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1910715228523831296",
+        "conversation_id": "2121788847956832619",
+        "created_at": "2026-11-16T20:24:38.000Z",
+        "display_text_range": [
+          10,
+          85
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T21:24:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122425633880088590"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1432261151371395073",
+              "start": 0,
+              "username": "0xcg2100"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122425633880088590",
+        "in_reply_to_user_id": "1432261151371395073",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121788847956832619",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@0xcg2100 玩你妈了个逼的合约😭😭😭我操你麻辣隔壁的😡😡😡天天你马勒戈壁插针插针😫😫😫老子操你马勒戈壁的🤬🤬🤬天天你马勒戈壁玩玩玩✋🏻🤚🏻玩你妈了个臭b合约😔😔😔"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121788800582180864"
+          ]
+        },
+        "author_id": "1432261151371395073",
+        "conversation_id": "2121788847956832619",
+        "created_at": "2026-11-15T02:14:16.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T03:14:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121788847956832619"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/SDxmfez5K1",
+              "end": 31,
+              "expanded_url": "https://x.com/0xcg2100/status/2121788847956832619/video/1",
+              "media_key": "13_2121788800582180864",
+              "start": 8,
+              "url": "https://t.co/SDxmfez5K1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121788847956832619",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2121788800582180864"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "我经历过94,  312，519，1220，英国脱欧，luna暴雷，三箭资本暴雷，ftx顶流崩盘，各大交易所清退，矿机清退，十部发文，十二部发文，美股熔断，乌克兰战争，中东空袭，三上悠亚发币RUG，阿根廷总统米莱发币RUG，川普老婆发币RUG，拜登儿发币RUG，马斯克女友发币RUG，马斯克儿发币RUG，1011和1030，马杜罗连夜逛美，霍尔木兹海峡对掏，BN被盗，时隔20年老美共和中选全输，Ledger出事，英特尔一天跌30%，黄仁勋出轨，黄仁勋除名, 总之，我所经历的是你红果都写不出来的剧情！"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 111,
+          "impression_count": 477922,
+          "like_count": 312,
+          "quote_count": 1,
+          "reply_count": 22,
+          "retweet_count": 14
+        },
+        "reply_settings": "everyone",
+        "text": "我经历过94, https://t.co/SDxmfez5K1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-11T15:23:19.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "fnvpn1.net/#/register?cod…",
+                "end": 23,
+                "expanded_url": "https://www.fnvpn1.net/#/register?code=LTvljRT1",
+                "start": 0,
+                "url": "https://t.co/7QmOrkHoKY"
+              }
+            ]
+          }
+        },
+        "id": "1910715228523831296",
+        "is_identity_verified": false,
+        "location": "自用蜂鸟vpn",
+        "most_recent_tweet_id": "2122425633880088590",
+        "name": "小玉",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1910715228523831296/1766048126",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011441195206184960/1Y96PmUx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1982,
+          "following_count": 169,
+          "like_count": 21020,
+          "listed_count": 0,
+          "media_count": 32,
+          "tweet_count": 6756
+        },
+        "url": "https://t.co/7QmOrkHoKY",
+        "username": "suyu2486",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-08-30T08:37:43.000Z",
+        "description": "Long Bitcoin  & AI ，Short the World",
+        "id": "1432261151371395073",
+        "is_identity_verified": false,
+        "location": "metaverse",
+        "most_recent_tweet_id": "2122332396540559660",
+        "name": "0XXX",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1432261151371395073/1783925939",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115324263330947072/LM81bzO1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10117,
+          "following_count": 2483,
+          "like_count": 2400,
+          "listed_count": 182,
+          "media_count": 950,
+          "tweet_count": 6142
+        },
+        "url": "",
+        "username": "0xcg2100",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
